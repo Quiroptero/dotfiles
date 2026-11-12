@@ -36,6 +36,7 @@ return {
         })
 
         telescope.load_extension("fzf")
+        telescope.load_extension("emoji")
 
         -- set keymaps
         local k = vim.keymap
