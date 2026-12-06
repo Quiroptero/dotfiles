@@ -56,11 +56,13 @@ fi
 source $ZSH/oh-my-zsh.sh
 
 # Ensure key bindings
-
 {{ if eq .chezmoi.os "darwin" }}
 bindkey "\e[1;3D" backward-word # ⌥←
 bindkey "\e[1;3C" forward-word # ⌥→
 {{ end }}
+
+# Broot
+source $HOME/.config/broot/launcher/bash/br
 
 end_time=$(date +%s.%N)
 runtime=$(echo "$end_time - $start_time" | bc)
